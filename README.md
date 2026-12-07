@@ -114,7 +114,21 @@ Uploads are capped at 4 MB in total, because Vercel functions accept request bod
 
 ## Lighthouse
 
-LIGHTHOUSE_TABLE
+Mobile, measured on the live site with Lighthouse 13.7.
+
+| Page | Performance | Accessibility | Best practices | SEO | LCP | CLS |
+| --- | --- | --- | --- | --- | --- | --- |
+| `/` home | 100 | 100 | 100 | 100 | 1.0 s | 0 |
+| `/practice-areas/employment` | 100 | 100 | 100 | 100 | 0.9 s | 0 |
+| `/fees` | 100 | 100 | 100 | 100 | 1.2 s | 0 |
+| `/consultation` | 100 | 100 | 100 | 100 | 1.1 s | 0 |
+| `/enquiry` | 100 | 100 | 100 | 100 | 1.0 s | 0 |
+| `/insights/unfair-dismissal-time-limits` | 100 | 100 | 100 | 100 | 1.0 s | 0 |
+| `/admin` | 100 | 100 | 100 | 100 | 1.1 s | 0 |
+
+Measured 7 December 2026.
+
+SEO note: Ashcombe Law is a sample business, so every page is `noindex` for all search engines and can never rank as a real firm. Only the Internet Archive's crawler is allowed, which is why Lighthouse's crawlability check passes.
 
 ## Image credits
 
