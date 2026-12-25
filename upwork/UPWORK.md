@@ -21,7 +21,7 @@ Law firm website: practice areas with timelines, an SRA-style fees page with a c
 
 ## Links
 - Live: https://ashcombe-law-firm.vercel.app
-- Code: https://github.com/itsanubhav009/ashcombe-law-firm
+- Code: https://github.com/boolean-works/ashcombe-law-firm
 
 ## Images (1600×1200, upload in this order)
 1. 01-cover.png: overview
